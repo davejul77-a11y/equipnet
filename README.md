@@ -1,4 +1,3 @@
-A decentralized system for tokenized equipment financing and machines-as-a-service built on the Stacks blockchain using Clarity smart contracts.
 
 ## Overview
 
